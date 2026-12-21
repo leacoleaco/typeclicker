@@ -2,6 +2,8 @@
 
 # typeclicker
 
+<a href="https://youtu.be/7I6g0nMnDGY"><img alt="使用左手，点击一切。" src="cover.jpg" width="640" height="360"></a>
+
 <a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="下载 Windows 安装包" src="download-zh.png" width="359" height="72"></a>
 
 [官网](https://typeclicker.com/)

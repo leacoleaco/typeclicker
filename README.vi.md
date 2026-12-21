@@ -2,6 +2,8 @@
 
 # typeclicker
 
+<a href="https://youtu.be/7I6g0nMnDGY"><img alt="Với tay trái. Nhấp vào mọi thứ." src="cover.jpg" width="640" height="360"></a>
+
 <a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="Tải trình cài đặt Windows" src="https://img.shields.io/badge/%E2%86%93%20T%E1%BA%A3i%20tr%C3%ACnh%20c%C3%A0i%20%C4%91%E1%BA%B7t%20Windows-f95619?style=for-the-badge"></a>
 
 [Trang web](https://typeclicker.com/)

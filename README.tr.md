@@ -2,6 +2,8 @@
 
 # typeclicker
 
+<a href="https://youtu.be/7I6g0nMnDGY"><img alt="Sol elinizle. Her şeye tıklayın." src="cover.jpg" width="640" height="360"></a>
+
 <a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="Windows yükleyicisini indir" src="https://img.shields.io/badge/%E2%86%93%20Windows%20y%C3%BCkleyicisini%20indir-f95619?style=for-the-badge"></a>
 
 [Web sitesi](https://typeclicker.com/)

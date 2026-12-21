@@ -2,6 +2,8 @@
 
 # typeclicker
 
+<a href="https://youtu.be/7I6g0nMnDGY"><img alt="왼손만으로. 무엇이든 클릭." src="cover.jpg" width="640" height="360"></a>
+
 <a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="↓ Windows 설치 프로그램 다운로드" src="https://img.shields.io/badge/%E2%86%93%20Windows%20%EC%84%A4%EC%B9%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-f95619?style=for-the-badge"></a>
 
 [웹사이트](https://typeclicker.com/)

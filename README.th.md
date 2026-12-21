@@ -2,6 +2,8 @@
 
 # typeclicker
 
+<a href="https://youtu.be/7I6g0nMnDGY"><img alt="ด้วยมือซ้าย คลิกได้ทุกอย่าง" src="cover.jpg" width="640" height="360"></a>
+
 <a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="ดาวน์โหลดตัวติดตั้ง Windows" src="https://img.shields.io/badge/%E2%86%93%20%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%20Windows-f95619?style=for-the-badge"></a>
 
 [เว็บไซต์](https://typeclicker.com/)

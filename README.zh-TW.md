@@ -2,6 +2,8 @@
 
 # typeclicker
 
+<a href="https://youtu.be/7I6g0nMnDGY"><img alt="用左手，點擊一切。" src="cover.jpg" width="640" height="360"></a>
+
 <a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="↓ 下載 Windows 安裝程式" src="https://img.shields.io/badge/%E2%86%93%20%E4%B8%8B%E8%BC%89%20Windows%20%E5%AE%89%E8%A3%9D%E7%A8%8B%E5%BC%8F-f95619?style=for-the-badge"></a>
 
 [網站](https://typeclicker.com/)

@@ -2,6 +2,8 @@
 
 # typeclicker
 
+<a href="https://youtu.be/7I6g0nMnDGY"><img alt="Con la mano izquierda. Hagan clic en todo." src="cover.jpg" width="640" height="360"></a>
+
 <a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="Descargar el instalador de Windows" src="https://img.shields.io/badge/%E2%86%93%20Descargar%20el%20instalador%20de%20Windows-f95619?style=for-the-badge"></a>
 
 [Sitio web](https://typeclicker.com/)

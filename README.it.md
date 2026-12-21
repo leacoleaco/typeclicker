@@ -2,6 +2,8 @@
 
 # typeclicker
 
+<a href="https://youtu.be/7I6g0nMnDGY"><img alt="Con la mano sinistra. Fai clic su tutto." src="cover.jpg" width="640" height="360"></a>
+
 <a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="Scarica il programma di installazione di Windows" src="https://img.shields.io/badge/%E2%86%93%20Scarica%20il%20programma%20di%20installazione%20di%20Windows-f95619?style=for-the-badge"></a>
 
 [Sito web](https://typeclicker.com/)
